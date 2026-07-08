@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="NBX Digital">
+  <defs>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e40af"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="xGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e40af"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="100" cy="100" r="96" fill="none" stroke="url(#ringGrad)" stroke-width="2"/>
+
+  <text x="100" y="88" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="700" fill="url(#textGrad)">NB</text>
+  <text x="148" y="88" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="700" fill="url(#xGrad)">X</text>
+
+  <line x1="55" y1="108" x2="75" y2="108" stroke="url(#ringGrad)" stroke-width="1.5"/>
+  <text x="100" y="113" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" fill="#94a3b8" letter-spacing="4">DIGITAL</text>
+  <line x1="125" y1="108" x2="145" y2="108" stroke="url(#ringGrad)" stroke-width="1.5"/>
+</svg>
